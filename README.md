@@ -10,3 +10,9 @@ The project is split across two repositories in the [upb-nemobil-fleet-sizing](h
 ## Acknowledgment
 
 Developed in part within the [NeMo.bil](https://nemo-bil.de/) project, funded by the German Federal Ministry for Economic Affairs and Energy (BMWE, formerly BMWK).
+
+# Finanziert von der Europäischen Union – NextGenerationEU
+![Finanziert von der Europäischen Union – NextGenerationEU](images/ForderlogoDE.jpg)
+
+# Funded by the European Union – NextGenerationEU
+![Funded by the European Union – NextGenerationEU](images/ForderlogoEN.jpg)
